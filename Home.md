@@ -17,7 +17,8 @@ To export a roports module, follow these steps:
 Note: 
 If the report have more than 500 rows, the pdf output will be truncated. 
 
-1. select the Date range filter to select the **include charts**.
-1. If the reports have more than 10k rows, go for email option.
+*  select the Date range filter to select the **include charts**.
+*  If the reports have more than 10k rows, go for email option.
+
 Note: 
 The download link will expires in 24 hrs.
