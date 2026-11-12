@@ -1,6 +1,5 @@
-Export feature — added to reports module. User goes to Reports, picks a report, hits the export icon (top right, arrow pointing down). Modal opens. Can pick CSV, XLSX or PDF. PDF max 500 rows, if more it truncates silently. Date range filter applies to export. There’s a checkbox “include charts” — only works for PDF. Big exports (>10k rows) get emailed instead of downloaded, link expires in 24 hrs. Need “Export” permission, admins grant it.
- 
-# Export a reports module
+
+# Export a Reports Module
 
 Prerequisites:
 
