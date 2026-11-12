@@ -3,9 +3,9 @@
 
 Prerequisites:
 
-* Ensure you have a “Export” permission to download a report module.
+* Ensure you have a **Export** permission to download a report module.
 
-To export a roports module, follow these steps:
+To export a reports module, follow these steps:
 
 1. Navigate to **Reports**.
 1. Select the required report.
